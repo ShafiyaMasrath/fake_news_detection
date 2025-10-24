@@ -45,15 +45,16 @@ This project is a **machine learning application** that detects **fake news**. I
 
 1. Run the script:
     ```bash
-    python fake_news_detection.py
+    python train.py
     ```
 2. Enter a news article when prompted to check if it's fake or true.
 
 ## Dataset
 
-- `Fake.csv` → Fake news articles  
-- `True.csv` → Real news articles  
-- The script combines both datasets and labels them automatically.
+Note: The datasets are large and not included in the repo. Please download them manually.
+https://www.kaggle.com/datasets/bhavikjikadara/fake-news-detection
+After downloading, place the CSV files in the data/ folder
+The script will automatically combine and label them.
 
 ## Outcome
 
