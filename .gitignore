@@ -1,0 +1,11 @@
+# Ignore large datasets
+data/Fake.csv
+data/True.csv
+data/fake_news.csv
+
+# Ignore Python virtual environment
+.venv/
+
+# Optional: Ignore compiled Python files
+__pycache__/
+*.pyc
